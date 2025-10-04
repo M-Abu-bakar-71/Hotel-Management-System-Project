@@ -1,0 +1,2 @@
+ROOM,120,single,1000,Available
+ROOM,100,double,500,Available
